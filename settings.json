@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "tiremc.playwithbao.com",
+    "port": 32190,
     "version": "",
     "try-creative": false
   },
